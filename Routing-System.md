@@ -30,5 +30,5 @@ A helper file to help navigation. it has some functions such as
 this function require a route information in json file and will create a jsx route element from react-router-dom for this application
 ### pathTo(comp,parameter)
 the function will create a string path to be used for navigating different URLs & If the URL contains parameters and it’ll be replaced by provided configurations. It has 2 arguments :
-1. comp : the component you want to know the path
+1. comp : the component registry key
 2. parameter : some additional information for the URL and defined in object i.e `{ userId : 1}`
