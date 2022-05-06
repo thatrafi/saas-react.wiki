@@ -32,3 +32,5 @@ this function require a route information in json file and will create a jsx rou
 the function will create a string path to be used for navigating different URLs & If the URL contains parameters and it’ll be replaced by provided configurations. It has 2 arguments :
 1. comp : the component registry key
 2. parameter : some additional information for the URL and defined in object i.e `{ userId : 1}`
+
+if the component is not found or it has unmatched parameters it will always return default path '/'
