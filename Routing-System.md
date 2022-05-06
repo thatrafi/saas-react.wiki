@@ -20,6 +20,15 @@ above is the example of route object
 
 ## registry.js
 A javascript file to associate a component to a key, so you can access the component through that key 
-`export const componentRegistry = {
+`const componentRegistry = {
   pricing: <PricingPage />,
 }`
+
+## routes.js
+A helper file to help navigation. it has some functions such as
+### createRoutes()
+this function require a route information in json file and will create a jsx route element from react-router-dom for this application
+### pathTo(comp,parameter)
+the function will create a string path to be used for navigating different URLs & If the URL contains parameters and it’ll be replaced by provided configurations. It has 2 arguments :
+1. comp : which component 
+2. parameter : some additional information for the route
