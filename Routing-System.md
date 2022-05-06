@@ -1,2 +1,19 @@
 # React Router
-the routing for this project uses the latest version of react router ( version 6.3.0 ). To see the full documentation of this version you can refer to this site [React Router Docs](https://reactrouter.com/docs/en/v6)
+The routing for this project uses the latest version of react router ( version 6.3.0 ). To see the full documentation of this version you can refer to this site [React Router Docs](https://reactrouter.com/docs/en/v6)
+
+# Files
+All the code files related about the routing is in src/route folder.
+
+## data.json
+To create dynamic route, it's required to provide a json file which contains routing information for this project
+`{
+        "title": "Home",
+        "path": "/",
+        "isHiddenNav": false,
+        "component": "home"
+    }`
+above is the example of route object
+1. title : title of the page
+2. path : the url segment for the page
+3. isHiddenNav : is a flag to determine whether the route is displayed to the navbar or not
+3. component : component that should render to this route. it's represented with **component registry key**
