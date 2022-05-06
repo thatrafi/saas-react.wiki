@@ -33,4 +33,4 @@ the function will create a string path to be used for navigating different URLs 
 1. comp : the component registry key
 2. parameter : some additional information for the URL and defined in object i.e `{ userId : 1}`
 
-if the component is not found or it has unmatched parameters it will always return default path '/'
+if the component key is not found or it has unmatched parameters it will always return default path '/'
