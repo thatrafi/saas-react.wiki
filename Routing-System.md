@@ -17,3 +17,9 @@ above is the example of route object
 2. path : the url segment for the page
 3. isHiddenNav : is a flag to determine whether the route is displayed to the navbar or not
 3. component : component that should render to this route. it's represented with **component registry key**
+
+## registry.js
+A javascript file to associate a component to a key, so you can access the component through that key 
+`export const componentRegistry = {
+  pricing: <PricingPage />,
+}`
